@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://bswykytb2ex8h"]
+
+[ext_resource type="Texture2D" uid="uid://du41peipmlu85" path="res://tileset/objects/objects.png" id="1_dcgk5"]
+
+[node name="Tree" type="StaticBody2D"]
+y_sort_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(0, -4)
+texture = ExtResource("1_dcgk5")
+offset = Vector2(0, -13)
+region_enabled = true
+region_rect = Rect2(0, 32, 32, 48)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 0)

@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://mssklbyuwuyf"]
+
+[ext_resource type="Texture2D" uid="uid://du41peipmlu85" path="res://tileset/objects/objects.png" id="1_hdwey"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hdwey"]
+size = Vector2(10, 23)
+
+[node name="ChairLeft" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_hdwey")
+offset = Vector2(0, -9)
+region_enabled = true
+region_rect = Rect2(208, 32, 16, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -8.5)
+shape = SubResource("RectangleShape2D_hdwey")

@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbslupuoeah37"]
+
+[ext_resource type="Texture2D" uid="uid://du41peipmlu85" path="res://tileset/objects/objects.png" id="1_o8vxt"]
+
+[node name="oak trunk" type="StaticBody2D"]
+y_sort_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_o8vxt")
+region_enabled = true
+region_rect = Rect2(64, 32, 16, 16)

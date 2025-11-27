@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://gsqcxvpgfcx"]
+
+[ext_resource type="Texture2D" uid="uid://du41peipmlu85" path="res://tileset/objects/objects.png" id="1_rd2nq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l6tsb"]
+size = Vector2(21.5, 14)
+
+[node name="HayStack" type="StaticBody2D"]
+y_sort_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_rd2nq")
+region_enabled = true
+region_rect = Rect2(208, 0, 32, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.25, 1)
+shape = SubResource("RectangleShape2D_l6tsb")

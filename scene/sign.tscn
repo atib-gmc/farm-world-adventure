@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2aockp6prx3f"]
+
+[ext_resource type="Texture2D" uid="uid://du41peipmlu85" path="res://tileset/objects/objects.png" id="1_yg7xj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ms1ol"]
+size = Vector2(7, 4)
+
+[node name="Sign" type="StaticBody2D"]
+y_sort_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1, -3)
+texture = ExtResource("1_yg7xj")
+region_enabled = true
+region_rect = Rect2(112, 16, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_ms1ol")

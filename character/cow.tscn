@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3 uid="uid://c6xfy53ky6tgs"]
+
+[ext_resource type="Texture2D" uid="uid://bkc7ta4du465c" path="res://tileset/animals/cow-idle.png" id="1_hnrsk"]
+[ext_resource type="Script" uid="uid://cj4q26y41133r" path="res://character/cow.gd" id="1_vxomh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxomh"]
+atlas = ExtResource("1_hnrsk")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51my1"]
+atlas = ExtResource("1_hnrsk")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f84fi"]
+atlas = ExtResource("1_hnrsk")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_02i51"]
+atlas = ExtResource("1_hnrsk")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_efbor"]
+atlas = ExtResource("1_hnrsk")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibvjv"]
+atlas = ExtResource("1_hnrsk")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wqq7i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxomh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_51my1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f84fi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_02i51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_efbor")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibvjv")
+}],
+"loop": true,
+"name": &"left_idle",
+"speed": 5.0
+}]
+
+[node name="Cow" type="CharacterBody2D"]
+script = ExtResource("1_vxomh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.45833334, 0.5)
+sprite_frames = SubResource("SpriteFrames_wqq7i")
+animation = &"left_idle"
+frame = 1
+frame_progress = 0.6859405

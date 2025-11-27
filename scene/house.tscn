@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://c31o5rvq5picb"]
+
+[ext_resource type="Texture2D" uid="uid://cbhfo23hhuws2" path="res://tileset/buildings/Sprite-0003.png" id="1_hfkix"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d2bti"]
+size = Vector2(47, 31)
+
+[node name="house" type="StaticBody2D"]
+y_sort_enabled = true
+position = Vector2(-117, -38)
+
+[node name="house" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(119, 6)
+texture = ExtResource("1_hfkix")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(118, 16)
+shape = SubResource("RectangleShape2D_d2bti")

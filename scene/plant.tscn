@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://6yy74dxlcgpw"]
+
+[ext_resource type="Script" uid="uid://hj56pc13jc7u" path="res://scene/plant.gd" id="1_jg8dt"]
+[ext_resource type="Texture2D" uid="uid://c6cevu22tvbp0" path="res://tileset/wheat seed.png" id="1_ljeog"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ljeog"]
+size = Vector2(8, 8)
+
+[node name="wheat" type="Node2D"]
+y_sort_enabled = true
+position = Vector2(0, 1)
+script = ExtResource("1_jg8dt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ljeog")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -3)
+texture = ExtResource("1_ljeog")
+offset = Vector2(0, 2)
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
