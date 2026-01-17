@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3 uid="uid://bapqolbt6qdnw"]
+
+[ext_resource type="Texture2D" uid="uid://8kosnxy1x1k3" path="res://tileset/animals/chick-idle.png" id="1_bi7vo"]
+[ext_resource type="Script" uid="uid://ds014wy6aj5hy" path="res://character/chicken.gd" id="1_g3w2v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g3w2v"]
+atlas = ExtResource("1_bi7vo")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4oqw"]
+atlas = ExtResource("1_bi7vo")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5mqw"]
+atlas = ExtResource("1_bi7vo")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wyw03"]
+atlas = ExtResource("1_bi7vo")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_muhww"]
+animations = [{
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_g3w2v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4oqw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a5mqw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wyw03")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Chicken" type="StaticBody2D"]
+script = ExtResource("1_g3w2v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.625, 0.625)
+sprite_frames = SubResource("SpriteFrames_muhww")
+animation = &"idle"
+frame_progress = 0.49412456

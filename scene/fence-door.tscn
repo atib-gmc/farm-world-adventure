@@ -1,0 +1,94 @@
+[gd_scene load_steps=13 format=3 uid="uid://nkay4u35tsqq"]
+
+[ext_resource type="Script" uid="uid://blo0y4a8agrnk" path="res://scene/fence_door.gd" id="1_57i38"]
+[ext_resource type="Texture2D" uid="uid://c1gvle6324rp2" path="res://tileset/objects/fence.png" id="1_ajqjd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_57i38"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(48, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnyhe"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kyu0o"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3i2s"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ic3np"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4m1n"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlwqa"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vse6c"]
+atlas = ExtResource("1_ajqjd")
+region = Rect2(48, 48, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q4oya"]
+animations = [{
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_57i38")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_lnyhe")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_kyu0o")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_p3i2s")
+}],
+"loop": false,
+"name": &"close_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_ic3np")
+}, {
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_s4m1n")
+}, {
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_vlwqa")
+}, {
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_vse6c")
+}],
+"loop": false,
+"name": &"open_down",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lnyhe"]
+size = Vector2(21.5, 20)
+
+[node name="FenceDoor" type="Node2D"]
+script = ExtResource("1_57i38")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_q4oya")
+animation = &"close_down"
+frame = 3
+frame_progress = 1.0
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0.25, 0)
+shape = SubResource("RectangleShape2D_lnyhe")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

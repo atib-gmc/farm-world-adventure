@@ -1,0 +1,69 @@
+[gd_scene load_steps=11 format=3 uid="uid://cvsrxcxswr51w"]
+
+[ext_resource type="Script" uid="uid://bjdqhb8bkyexy" path="res://scene/grass_anim.gd" id="1_k7g5q"]
+[ext_resource type="Texture2D" uid="uid://bkt6d2v75jct2" path="res://tileset/objects/grass_animated.png" id="1_kxopd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7g5q"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ae2oe"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8id8p"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8eeb5"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0l0u6"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rbmrq"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7v2b"]
+atlas = ExtResource("1_kxopd")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fbod7"]
+animations = [{
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_k7g5q")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_ae2oe")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_8id8p")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_8eeb5")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_0l0u6")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_rbmrq")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_x7v2b")
+}],
+"loop": true,
+"name": &"anim",
+"speed": 5.0
+}]
+
+[node name="StaticBody2D" type="StaticBody2D"]
+script = ExtResource("1_k7g5q")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_fbod7")
+animation = &"anim"
+frame_progress = 0.42036957

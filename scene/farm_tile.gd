@@ -15,3 +15,6 @@ func plant_seed():
     var plant = plant_scene.instantiate()
     add_child(plant)
     plant.position = Vector2.ZERO # sesuaikan jika sprite perlu offset
+
+func reset():
+    planted = false

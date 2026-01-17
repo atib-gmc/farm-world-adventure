@@ -1,0 +1,121 @@
+[gd_scene load_steps=16 format=3 uid="uid://bsvvkcjwcj14v"]
+
+[ext_resource type="Texture2D" uid="uid://cq7rnt2ghxfp" path="res://tileset/animals/pigs-Sheet.png" id="1_l4q2v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1oau"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(0, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e13wj"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(48, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ha0f7"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(96, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qcf1v"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(144, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0d3ao"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(192, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gs26x"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(240, 96, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fjgv"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hvqpc"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sewpc"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5p5p"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xiwou"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ufph"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(96, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_worm4"]
+atlas = ExtResource("1_l4q2v")
+region = Rect2(144, 48, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gv0wk"]
+animations = [{
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_i1oau")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_e13wj")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_ha0f7")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_qcf1v")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_0d3ao")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_gs26x")
+}],
+"loop": true,
+"name": &"eating",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_1fjgv")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_hvqpc")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_sewpc")
+}],
+"loop": true,
+"name": &"idel",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_u5p5p")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_xiwou")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_7ufph")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_worm4")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Pig" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0.8750005, -0.12499952)
+scale = Vector2(0.421875, 0.421875)
+sprite_frames = SubResource("SpriteFrames_gv0wk")
+animation = &"walk"
+frame_progress = 0.04675282

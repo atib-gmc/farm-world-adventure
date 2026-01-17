@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6v5yx7bex3im"]
+
+[ext_resource type="Texture2D" uid="uid://noaq3sccm6b5" path="res://tileset/buildings/wooden-house.png" id="1_wi2q0"]
+
+[node name="Housev2" type="StaticBody2D"]
+y_sort_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_wi2q0")

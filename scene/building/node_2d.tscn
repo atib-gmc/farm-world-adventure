@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://d05gum816ge5o"]
+
+[ext_resource type="Texture2D" uid="uid://dp7ryfaai7q58" path="res://tileset/buildings/buildings.png" id="1_d0371"]
+
+[node name="Node2D" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_d0371")
+region_enabled = true
+region_rect = Rect2(48, 80, 32, 32)

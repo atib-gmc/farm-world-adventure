@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://du835umh8vfnt"]
+
+[ext_resource type="Script" uid="uid://cuvn46himiwbw" path="res://scene/wheat.gd" id="1_5abl2"]
+[ext_resource type="Texture2D" uid="uid://d2b8by54ap32l" path="res://tileset/plant-and-seeds.png" id="1_6v1ia"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5abl2"]
+radius = 9.0
+
+[node name="Wheat" type="Area2D"]
+script = ExtResource("1_5abl2")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("1_6v1ia")
+region_enabled = true
+region_rect = Rect2(80, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_5abl2")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

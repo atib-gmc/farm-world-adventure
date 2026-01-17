@@ -1,0 +1,129 @@
+[gd_scene load_steps=18 format=3 uid="uid://bahoyujad2vr6"]
+
+[ext_resource type="Script" uid="uid://b6tmyqdnaa8d" path="res://scene/sheep.gd" id="1_6452v"]
+[ext_resource type="Texture2D" uid="uid://cribmxlc1eagy" path="res://tileset/animals/sheep-Sheet.png" id="1_r7li7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6452v"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(0, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e4seb"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(48, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ca3w"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(96, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ay7w8"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(144, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i001w"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(192, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnbka"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(240, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_adjxe"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(288, 144, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejqgj"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n84k5"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xb6vb"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_47ght"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t28rv"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ue3a0"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(96, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hynys"]
+atlas = ExtResource("1_r7li7")
+region = Rect2(144, 48, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gae3s"]
+animations = [{
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_6452v")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_e4seb")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_4ca3w")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_ay7w8")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_i001w")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_rnbka")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_adjxe")
+}],
+"loop": true,
+"name": &"eating",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_ejqgj")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_n84k5")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_xb6vb")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_47ght")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_t28rv")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_ue3a0")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_hynys")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Sheep" type="Node2D"]
+script = ExtResource("1_6452v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.39062497, 0.39062497)
+sprite_frames = SubResource("SpriteFrames_gae3s")
+animation = &"eating"
+frame_progress = 0.03742038

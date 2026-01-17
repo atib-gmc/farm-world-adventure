@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ck1ab3ntvq6y7"]
+
+[ext_resource type="Texture2D" uid="uid://c4yw2qjyt6j3u" path="res://tileset/buildings/chicken_house.png" id="1_ghesj"]
+
+[node name="chicken_house" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ghesj")

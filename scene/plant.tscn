@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ljeog"]
 size = Vector2(8, 8)
 
-[node name="wheat" type="Node2D"]
+[node name="wheat" type="Area2D" groups=["plant"]]
 y_sort_enabled = true
 position = Vector2(0, 1)
 script = ExtResource("1_jg8dt")

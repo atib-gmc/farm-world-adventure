@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkc7ta4du465c"
-path="res://.godot/imported/cow-idle.png-2e6137ab82701ab6fb53c4f63e25ec81.ctex"
+uid="uid://cdbk4p8tmm32r"
+path="res://.godot/imported/grass-decor.png-f409898adb19fb330350421ad26b5b1a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://tileset/animals/cow-idle.png"
-dest_files=["res://.godot/imported/cow-idle.png-2e6137ab82701ab6fb53c4f63e25ec81.ctex"]
+source_file="res://tileset/grass-decor.png"
+dest_files=["res://.godot/imported/grass-decor.png-f409898adb19fb330350421ad26b5b1a.ctex"]
 
 [params]
 
